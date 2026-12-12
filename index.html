@@ -1,0 +1,202 @@
+HTML
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anime World</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #101018;
+      color: white;
+      font-family: Arial, sans-serif;
+    }
+
+    header {
+      background: #191925;
+      padding: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #29293a;
+    }
+
+    .logo {
+      color: #a78bfa;
+      font-size: 25px;
+      font-weight: bold;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-right: 12px;
+      font-size: 14px;
+    }
+
+    .hero {
+      padding: 65px 20px;
+      text-align: center;
+      background: linear-gradient(135deg, #29204d, #171725);
+    }
+
+    .hero h1 {
+      font-size: 32px;
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      color: #c5c2d6;
+      margin-bottom: 25px;
+    }
+
+    .hero button {
+      background: #8b5cf6;
+      color: white;
+      border: none;
+      padding: 13px 28px;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    .container {
+      padding: 25px 15px;
+    }
+
+    .section-title {
+      font-size: 22px;
+      margin-bottom: 20px;
+      border-right: 4px solid #a78bfa;
+      padding-right: 10px;
+    }
+
+    .anime-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 15px;
+    }
+
+    .anime-card {
+      background: #1d1d2b;
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    .poster {
+      height: 190px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 42px;
+      background: linear-gradient(145deg, #563c91, #20203d);
+    }
+
+    .anime-card:nth-child(2) .poster {
+      background: linear-gradient(145deg, #87434f, #27203d);
+    }
+
+    .anime-card:nth-child(3) .poster {
+      background: linear-gradient(145deg, #276c75, #20203d);
+    }
+
+    .anime-card:nth-child(4) .poster {
+      background: linear-gradient(145deg, #89602e, #29203d);
+    }
+
+    .anime-info {
+      padding: 12px;
+    }
+
+    .anime-info h3 {
+      font-size: 16px;
+      margin-bottom: 8px;
+    }
+
+    .anime-info p {
+      color: #aaa8bb;
+      font-size: 12px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      background: #191925;
+      color: #aaa8bb;
+      margin-top: 30px;
+      font-size: 13px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">Anime World</div>
+    <nav>
+      <a href="#">الرئيسية</a>
+      <a href="#anime">الأنمي</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>مرحباً بك في عالم الأنمي</h1>
+    <p>اكتشف عوالم جديدة واستمتع بأفضل المغامرات.</p>
+    <button onclick="document.getElementById('anime').scrollIntoView({behavior:'smooth'})">
+      استكشف الأنمي
+    </button>
+  </section>
+
+  <main class="container" id="anime">
+    <h2 class="section-title">أحدث الأنميات</h2>
+
+    <div class="anime-grid">
+
+      <div class="anime-card">
+        <div class="poster">⚔️</div>
+        <div class="anime-info">
+          <h3>عالم المغامرات</h3>
+          <p>مغامرة • خيال</p>
+        </div>
+      </div>
+
+      <div class="anime-card">
+        <div class="poster">🌌</div>
+        <div class="anime-info">
+          <h3>أسرار الكون</h3>
+          <p>خيال علمي • غموض</p>
+        </div>
+      </div>
+
+      <div class="anime-card">
+        <div class="poster">🔥</div>
+        <div class="anime-info">
+          <h3>قوة الأبطال</h3>
+          <p>أكشن • مغامرة</p>
+        </div>
+      </div>
+
+      <div class="anime-card">
+        <div class="poster">🌸</div>
+        <div class="anime-info">
+          <h3>أحلام الربيع</h3>
+          <p>دراما • خيال</p>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <footer>
+    © 2026 Anime World - جميع الحقوق محفوظة
+  </footer>
+
+</body>
+</html>
